@@ -3,7 +3,7 @@ window.PROJECTS = [
   {
     name: "Gapwire",
     tagline: "Know which X conversations your brand should join each Monday.",
-    description: "Weekly conversation-coverage intelligence for X-native brands: where you're thin in buyer conversations, which Rooms are worth joining, drafts to ship, and a PDF brief you can forward as-is.",
+    description: "Every Monday, Gapwire shows a brand the buyer conversations it is missing on X, as a short list of tasks. Each one comes with the reason it matters and a draft to edit, and the report carries the client's name, ready to print or save as a PDF.",
     stack: ["Next.js", "TypeScript", "Prisma", "Supabase", "Stripe"],
     url: "https://gapwire.probablysmart.com",
     kind: "site",
